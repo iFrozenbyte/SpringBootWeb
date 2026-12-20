@@ -9,7 +9,7 @@ import lombok.Setter;
 @Setter
 public class PetUpdateRequestDto {
 
-    @NotNull(message = "поле <name> не может быть null")
+    @NotNull(message = "поле <name>  не может быть null")
     @NotBlank(message = "поле <name> не может быть пустым")
     private String name;
 }
